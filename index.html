@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trademark Drywall LLC | Commercial Drywall, Metal Framing & Acoustical Ceilings - Romulus, MI</title>
+  <meta name="description" content="Established 2002 in Romulus, MI. Trademark Drywall LLC delivers commercial drywall, metal stud framing, acoustical ceilings, and multi-story build-outs across Michigan and neighboring states." />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #F5F7FA;
+      --bg-surface: #FFFFFF;
+      --bg-dark: #0E141B;
+      --bg-dark-elev: #161F2A;
+      --ink-primary: #101720;
+      --ink-secondary: #4D5968;
+      --ink-muted: #7C8898;
+      --cobalt: #1D63DC;
+      --cobalt-deep: #154BB0;
+      --copper: #D9822B;
+      --copper-light: #F1B26D;
+      --border-light: rgba(16, 23, 32, 0.10);
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-soft: 0 20px 55px rgba(14, 20, 27, 0.08);
+      --shadow-card: 0 10px 28px rgba(14, 20, 27, 0.05);
+      --font-display: 'Space Grotesk', -apple-system, sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* TOP BAR */
+    .top-strip {
+      background: var(--bg-dark);
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 12px;
+      letter-spacing: 0.35px;
+      border-bottom: 1px solid rgba(29, 99, 220, 0.35);
+    }
+    .top-strip-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 24px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .top-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .top-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--copper);
+      display: inline-block;
+    }
+
+    /* STICKY HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 20px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-link img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+    .brand-sub {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--cobalt);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    .nav-links a {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--cobalt); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .lang-pill {
+      display: inline-flex;
+      background: #EAEFF5;
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: var(--bg-dark);
+      color: #fff;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      background: var(--cobalt);
+      color: #fff;
+      border: 1px solid var(--cobalt);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.25s;
+    }
+    .btn-primary:hover {
+      background: var(--cobalt-deep);
+      border-color: var(--cobalt-deep);
+      transform: translateY(-1px);
+    }
+    .btn-copper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      background: var(--copper);
+      color: #fff;
+      border: 1px solid var(--copper);
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      transition: all 0.25s;
+    }
+    .btn-copper:hover {
+      background: #C17120;
+      border-color: #C17120;
+      transform: translateY(-1px);
+    }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      background: #1B7A43;
+      color: #fff;
+      border: 1px solid #1B7A43;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      transition: all 0.25s;
+    }
+    .btn-whatsapp:hover {
+      background: #146135;
+      border-color: #146135;
+      transform: translateY(-1px);
+    }
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 26px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      transition: all 0.25s;
+    }
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: #fff;
+    }
+
+    /* FULL-BLEED ARCHITECTURAL HERO */
+    .hero {
+      position: relative;
+      min-height: 84vh;
+      display: flex;
+      align-items: center;
+      background: var(--bg-dark);
+      color: #fff;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('images_opt2/opt2_hero_commercial_drywall.jpg') center center / cover no-repeat;
+      transform: scale(1.02);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(100deg, rgba(11, 17, 24, 0.88) 0%, rgba(11, 17, 24, 0.56) 52%, rgba(11, 17, 24, 0.14) 100%);
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: block;
+      padding: 96px 24px 88px;
+    }
+    .hero-content {
+      max-width: 720px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--copper-light);
+      margin-bottom: 16px;
+    }
+    .eyebrow-line {
+      width: 34px;
+      height: 2px;
+      background: var(--cobalt);
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 5.2vw, 62px);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -1.2px;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+    .hero h1 span {
+      color: #6BA3FF;
+    }
+    .hero-lead {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 580px;
+      margin-bottom: 32px;
+      line-height: 1.65;
+    }
+    .hero-cta-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .hero-panel {
+      background: rgba(14, 20, 27, 0.80);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(18px);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.42);
+    }
+    .hero-panel-logo {
+      height: 44px;
+      width: auto;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+    .hero-panel-sub {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.78);
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      line-height: 1.55;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .hero-stat {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .hero-stat strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--copper-light);
+      line-height: 1.1;
+    }
+    .hero-stat span {
+      font-size: 10.5px;
+      color: rgba(255, 255, 255, 0.68);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      font-weight: 700;
+    }
+
+    /* SECTIONS */
+    .section { padding: 88px 0; }
+    .section-dark { background: var(--bg-dark); color: #fff; }
+    .section-white { background: var(--bg-surface); }
+    .section-header { max-width: 740px; margin-bottom: 44px; }
+    .section-header.center { margin-left: auto; margin-right: auto; text-align: center; }
+    .section-kicker {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--cobalt);
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+    .section-dark .section-kicker { color: var(--copper-light); }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 3.8vw, 46px);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.8px;
+      margin-bottom: 12px;
+    }
+    .section-subtitle {
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+    .section-dark .section-subtitle { color: rgba(255, 255, 255, 0.72); }
+
+    /* INTERACTIVE 6-TRADE CAPABILITIES STUDIO */
+    .trade-tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .trade-tab {
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .trade-tab:hover {
+      border-color: var(--cobalt);
+      color: var(--ink-primary);
+    }
+    .trade-tab.active {
+      background: var(--bg-dark);
+      color: #fff;
+      border-color: var(--bg-dark);
+      box-shadow: 0 8px 20px rgba(14, 20, 27, 0.18);
+    }
+    .studio-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      box-shadow: var(--shadow-soft);
+    }
+    .studio-photo-wrap {
+      position: relative;
+      min-height: 430px;
+      background: #101720;
+      overflow: hidden;
+    }
+    .studio-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .studio-card:hover .studio-photo-wrap img { transform: scale(1.03); }
+    .studio-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(14, 20, 27, 0.88);
+      backdrop-filter: blur(10px);
+      color: var(--copper-light);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      border: 1px solid rgba(241, 178, 109, 0.35);
+    }
+    .studio-info {
+      padding: 38px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .studio-info h3 {
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .studio-info p {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+    .spec-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 16px 0;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .spec-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+    .spec-track {
+      height: 6px;
+      background: #E7ECF2;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .spec-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--cobalt), #5A9BFF);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+    .ideal-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ideal-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      color: var(--ink-secondary);
+    }
+
+    /* INTERACTIVE DRYWALL & FRAMING ESTIMATOR */
+    .calc-shell {
+      background: var(--bg-dark-elev);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 34px;
+      align-items: stretch;
+    }
+    .calc-controls { display: flex; flex-direction: column; gap: 20px; }
+    .calc-field label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--copper-light);
+      margin-bottom: 8px;
+    }
+    .calc-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .calc-input, .calc-select {
+      width: 100%;
+      padding: 13px 15px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 600;
+      font-family: inherit;
+      outline: none;
+    }
+    .calc-select option { background: #141C26; color: #fff; }
+    .calc-input:focus, .calc-select:focus { border-color: var(--cobalt); }
+    .calc-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+    .calc-pill {
+      padding: 11px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.04);
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .calc-pill.active {
+      background: var(--cobalt);
+      color: #fff;
+      border-color: var(--cobalt);
+    }
+    .calc-result {
+      background: linear-gradient(155deg, #1B2736 0%, #101720 100%);
+      border: 1px solid rgba(29, 99, 220, 0.45);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .calc-result-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: rgba(255, 255, 255, 0.62);
+    }
+    .calc-price-range {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 3.4vw, 42px);
+      font-weight: 700;
+      color: var(--copper-light);
+      line-height: 1.08;
+      margin: 6px 0;
+    }
+    .calc-breakdown {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 16px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 13.5px;
+    }
+    .calc-b-row {
+      display: flex;
+      justify-content: space-between;
+      color: rgba(255, 255, 255, 0.8);
+    }
+    .calc-b-row strong { color: #fff; }
+    .calc-disclaimer {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.56);
+      line-height: 1.5;
+    }
+
+    /* 21-PROJECT REAL PORTFOLIO GALLERY */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .filter-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .filter-btn.active {
+      background: var(--cobalt);
+      color: #fff;
+      border-color: var(--cobalt);
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .proj-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--bg-dark);
+      border: 1px solid var(--border-light);
+      aspect-ratio: 4 / 3;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+    }
+    .proj-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .proj-card:hover img { transform: scale(1.06); }
+    .proj-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 14px 16px;
+      background: linear-gradient(0deg, rgba(14, 20, 27, 0.90) 0%, rgba(14, 20, 27, 0.0) 100%);
+      color: #fff;
+    }
+    .proj-cat {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--copper-light);
+      display: block;
+    }
+    .proj-title {
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    /* LIGHTBOX */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 12, 18, 0.92);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: 980px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+    .lightbox-inner img {
+      max-height: 80vh;
+      margin: 0 auto;
+      border-radius: 12px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+    .lightbox-caption {
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 14px;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 22px;
+      right: 26px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ABOUT / HQ SECTION */
+    .hq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .hq-photo-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--border-light);
+      position: relative;
+    }
+    .hq-photo-wrap img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+    }
+    .hq-badge {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      background: rgba(14, 20, 27, 0.90);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      border-left: 3px solid var(--copper);
+    }
+    .pillars-mini {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .pillar-mini {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .pillar-mini strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 4px;
+      color: var(--ink-primary);
+    }
+    .pillar-mini span {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .contact-info-box {
+      background: var(--bg-dark);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 38px 34px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .contact-info-box h3 {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .contact-detail {
+      padding: 14px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .contact-detail span {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--copper-light);
+      margin-bottom: 4px;
+    }
+    .contact-detail strong, .contact-detail a {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .contact-form-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 38px 36px;
+      box-shadow: var(--shadow-soft);
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-group label {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--ink-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(16, 23, 32, 0.18);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-size: 14.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    .form-control:focus { border-color: var(--cobalt); background: #fff; }
+    textarea.form-control { min-height: 115px; resize: vertical; }
+    .form-success {
+      display: none;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: #ECF8F0;
+      border: 1px solid #30A46C;
+      color: #165B38;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: #090D12;
+      color: rgba(255, 255, 255, 0.72);
+      padding: 48px 0 30px;
+      border-top: 1px solid rgba(29, 99, 220, 0.35);
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-top: 22px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.54);
+    }
+
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .hero-grid, .studio-card, .calc-shell, .hq-grid, .contact-grid { grid-template-columns: 1fr; }
+      .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .portfolio-grid, .form-grid, .calc-row-2, .pillars-mini { grid-template-columns: 1fr; }
+      .calc-shell, .contact-form-card, .contact-info-box, .studio-info { padding: 24px 20px; }
+      .brand-meta { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP ARCHITECTURAL BAR -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-group">
+        <span data-i18n="top_loc">11895 Wayne Rd., Suite 104, Romulus, MI 48174</span>
+        <span class="top-dot"></span>
+        <span data-i18n="top_est">Established 2002 | Michigan &amp; Midwest Commercial Coverage</span>
+      </div>
+      <div class="top-group">
+        <a href="mailto:info@trademarkdrywall.com">info@trademarkdrywall.com</a>
+        <span class="top-dot"></span>
+        <a href="tel:3135203935" style="font-weight:700; color:var(--copper-light);">(313) 520-3935</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link">
+        <img src="images/logo_dark.png" alt="Trademark Drywall LLC Logo" />
+        <div class="brand-meta">
+          <span class="brand-title">Trademark Drywall LLC</span>
+          <span class="brand-sub">EST. 2002 | ROMULUS, MI</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#capabilities" data-i18n="nav_cap">Capabilities</a>
+        <a href="#portfolio" data-i18n="nav_port">Real Projects</a>
+        <a href="#about" data-i18n="nav_about">About Us</a>
+        <a href="#contact" data-i18n="nav_contact">Request a Bid</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btnLangEn" onclick="setLanguage('en')">EN</button>
+          <button type="button" class="lang-btn" id="btnLangEs" onclick="setLanguage('es')">ES</button>
+        </div>
+        <a href="#contact" class="btn-primary" data-i18n="nav_cta">Request a Bid</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ARCHITECTURAL HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          <span data-i18n="hero_eyebrow">Commercial &amp; Architectural Drywall Contractors | Est. 2002</span>
+        </div>
+        <h1 data-i18n-html="hero_title">Precision Drywall, <span>Metal Framing</span> &amp; Acoustical Ceilings.</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Over 20 years of proven commercial and residential interior construction across Michigan and neighboring states. Built for offices, apartment buildings, warehouses, and custom architectural spaces.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#contact" class="btn-copper" data-i18n="hero_cta_1">Request a Free Consultation &amp; Bid</a>
+          <a href="#portfolio" class="btn-outline-light" data-i18n="hero_cta_2">View Our Projects</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE 6-TRADE CAPABILITIES STUDIO -->
+  <section class="section" id="capabilities">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="cap_kicker">Core Trades &amp; Capabilities</span>
+        <h2 class="section-title" data-i18n="cap_title">Every Space Counts — Engineered Inside Out</h2>
+        <p class="section-subtitle" data-i18n="cap_sub">
+          Explore our six core commercial and architectural divisions. From heavy-gauge metal stud framing to Level-5 smooth drywall and sculpted custom ceilings.
+        </p>
+      </div>
+
+      <div class="trade-tabs" id="tradeTabs">
+        <button type="button" class="trade-tab active" data-trade="drywall" onclick="selectTrade('drywall')" data-i18n="t_drywall">Commercial Drywall &amp; Level-5</button>
+        <button type="button" class="trade-tab" data-trade="framing" onclick="selectTrade('framing')" data-i18n="t_framing">Metal Stud Framing</button>
+        <button type="button" class="trade-tab" data-trade="ceilings" onclick="selectTrade('ceilings')" data-i18n="t_ceilings">Acoustical &amp; Custom Ceilings</button>
+        <button type="button" class="trade-tab" data-trade="apartments" onclick="selectTrade('apartments')" data-i18n="t_apartments">Apartments &amp; Multi-Family</button>
+        <button type="button" class="trade-tab" data-trade="offices" onclick="selectTrade('offices')" data-i18n="t_offices">Office Build-Outs</button>
+        <button type="button" class="trade-tab" data-trade="warehouses" onclick="selectTrade('warehouses')" data-i18n="t_warehouses">Warehouses &amp; Large Commercial</button>
+      </div>
+
+      <div class="studio-card">
+        <div class="studio-photo-wrap">
+          <img id="tradeImg" src="images_opt2/opt2_hero_commercial_drywall.jpg" alt="Trademark Drywall Capability" />
+          <div class="studio-badge" id="tradeBadge">Level-4 &amp; Level-5 Smooth Finish</div>
+        </div>
+        <div class="studio-info">
+          <div>
+            <h3 id="tradeTitle">Commercial Drywall &amp; Level-5 Finish</h3>
+            <p id="tradeDesc">High-speed hanging, fire-rated shaft walls, moisture/mold-resistant assemblies, and flawless Level-4 and Level-5 finishing ready for critical lighting and architectural paint.</p>
+          </div>
+
+          <div class="spec-bars">
+            <div>
+              <div class="spec-row-top">
+                <span data-i18n="sp_fire">Fire &amp; Acoustic Code Precision</span>
+                <span id="valFire">100%</span>
+              </div>
+              <div class="spec-track"><div class="spec-fill" id="barFire" style="width:100%;"></div></div>
+            </div>
+            <div>
+              <div class="spec-row-top">
+                <span data-i18n="sp_speed">Crew Production &amp; Schedule Reliability</span>
+                <span id="valSpeed">100%</span>
+              </div>
+              <div class="spec-track"><div class="spec-fill" id="barSpeed" style="width:100%;"></div></div>
+            </div>
+            <div>
+              <div class="spec-row-top">
+                <span data-i18n="sp_finish">Architectural Finish Precision</span>
+                <span id="valFinish">100%</span>
+              </div>
+              <div class="spec-track"><div class="spec-fill" id="barFinish" style="width:100%;"></div></div>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1px; color:var(--ink-muted); margin-bottom:8px;" data-i18n="sp_apps">Typical Applications</div>
+            <div class="ideal-tags" id="tradeTags"></div>
+          </div>
+
+          <div>
+            <button type="button" class="btn-primary" onclick="jumpToBid()" data-i18n="trade_btn">Request a Bid for This Trade</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REAL PROJECT PORTFOLIO GALLERY -->
+  <section class="section" id="portfolio" style="border-top:1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-kicker" data-i18n="port_kicker">Verified Jobsite Portfolio</span>
+        <h2 class="section-title" data-i18n="port_title">Real Completed &amp; Active Projects</h2>
+        <p class="section-subtitle" data-i18n="port_sub">
+          Tap any photograph to inspect our custom circular ceilings, commercial steel stud framing, atrium domes, and multi-story builds in full screen.
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" onclick="filterPortfolio('all', this)" data-i18n="pf_all">All Projects</button>
+        <button type="button" class="filter-btn" onclick="filterPortfolio('ceilings', this)" data-i18n="pf_ceil">Custom Ceilings &amp; Domes</button>
+        <button type="button" class="filter-btn" onclick="filterPortfolio('framing', this)" data-i18n="pf_fram">Metal Framing &amp; Commercial</button>
+        <button type="button" class="filter-btn" onclick="filterPortfolio('sites', this)" data-i18n="pf_sites">Multi-Story &amp; Jobsite Builds</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT & ROMULUS HEADQUARTERS -->
+  <section class="section section-white" id="about">
+    <div class="container hq-grid">
+      <div class="hq-photo-wrap">
+        <img src="images/office_hq.jpg" alt="Trademark Drywall LLC Headquarters in Romulus, Michigan" />
+        <div class="hq-badge">11895 Wayne Rd., Suite 104, Romulus, MI 48174</div>
+      </div>
+
+      <div>
+        <span class="section-kicker" data-i18n="hq_kicker">About Trademark Drywall LLC</span>
+        <h2 class="section-title" data-i18n="hq_title">Built in Romulus, MI. Expanding Across the Midwest.</h2>
+        <p class="section-subtitle" data-i18n="hq_desc">
+          Established in 2002 (MMII), Trademark Drywall LLC has spent over 20 years delivering commercial offices, multi-story apartment complexes, warehouses, and custom architectural interiors across Michigan and neighboring states.
+        </p>
+
+        <div class="pillars-mini">
+          <div class="pillar-mini">
+            <strong data-i18n="pm_1_t">Building Planning</strong>
+            <span data-i18n="pm_1_d">Blueprint takeoffs, pre-construction coordination, and clear line-item proposals.</span>
+          </div>
+          <div class="pillar-mini">
+            <strong data-i18n="pm_2_t">Renovating Spaces</strong>
+            <span data-i18n="pm_2_d">Fast tenant build-outs and interior remodeling with disciplined jobsite cleanliness.</span>
+          </div>
+          <div class="pillar-mini">
+            <strong data-i18n="pm_3_t">Commercial &amp; Real Estate</strong>
+            <span data-i18n="pm_3_d">Scalable crews for apartments, retail plazas, warehouses, and small offices.</span>
+          </div>
+          <div class="pillar-mini">
+            <strong data-i18n="pm_4_t">Free Consultation</strong>
+            <span data-i18n="pm_4_d">Honest budget quotations and fast, reliable scheduling from start to sign-off.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & BID REQUEST -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info-box">
+        <div>
+          <span class="section-kicker" style="color:var(--copper-light);" data-i18n="c_kicker">Get In Touch</span>
+          <h3 data-i18n="c_title">Let's Discuss Your Drywall &amp; Framing Project</h3>
+          <p style="color:rgba(255,255,255,0.72); font-size:14.5px; margin-top:10px;" data-i18n="c_sub">
+            Free consultation, accurate budget quotations, and dependable commercial or residential crews across Michigan.
+          </p>
+        </div>
+
+        <div class="contact-detail">
+          <span data-i18n="c_phone_lbl">Direct Phone</span>
+          <a href="tel:3135203935">(313) 520-3935</a>
+        </div>
+        <div class="contact-detail">
+          <span data-i18n="c_email_lbl">Official Email</span>
+          <a href="mailto:info@trademarkdrywall.com">info@trademarkdrywall.com</a>
+        </div>
+        <div class="contact-detail">
+          <span data-i18n="c_addr_lbl">Headquarters</span>
+          <strong>11895 Wayne Rd., Suite 104, Romulus, MI 48174</strong>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <a href="tel:3135203935" class="btn-copper" style="width:100%;" data-i18n="c_call_now">Call Now: (313) 520-3935</a>
+          <a href="https://wa.me/13135203935" target="_blank" rel="noopener" class="btn-whatsapp" style="width:100%;">
+            <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" style="flex-shrink:0;">
+              <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.352.616 4.648 1.787 6.672L2.667 29.333l6.827-1.787a13.28 13.28 0 0 0 6.51 1.707h.005c7.36 0 13.324-5.973 13.324-13.249 0-3.541-1.379-6.869-3.883-9.376a13.237 13.237 0 0 0-9.446-3.961zm7.781 18.773c-.331.928-1.92 1.771-2.667 1.883-.683.101-1.547.144-2.496-.16-.576-.187-1.317-.432-2.267-.843-3.989-1.723-6.592-5.733-6.795-6-.203-.267-1.621-2.16-1.621-4.123 0-1.963 1.024-2.928 1.387-3.328.363-.4.789-.501 1.051-.501.261 0 .523.005.752.016.24.011.565-.091.885.677.331.789 1.12 2.731 1.216 2.928.096.197.16.427.032.688-.128.261-.192.427-.384.651-.192.224-.405.501-.576.672-.192.192-.395.4-.171.789.224.389 1.003 1.653 2.155 2.677 1.483 1.323 2.731 1.733 3.12 1.925.389.192.613.16.843-.096.229-.256.971-1.131 1.232-1.52.261-.389.523-.325.88-.192.363.133 2.288 1.077 2.683 1.275.395.197.656.293.752.459.096.165.096.955-.235 1.883z"/>
+            </svg>
+            <span data-i18n="c_wa_now">Message on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3 style="font-family:var(--font-display); font-size:28px; margin-bottom:6px;" data-i18n="f_title">Request a Bid or Free Consultation</h3>
+        <p style="font-size:14px; color:var(--ink-secondary); margin-bottom:22px;" data-i18n="f_sub">
+          Share your project location, scope, and timeline. Our Romulus team responds promptly.
+        </p>
+
+        <form id="bidForm" onsubmit="handleBidSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bName" data-i18n="f_name">Full Name / Company</label>
+              <input type="text" id="bName" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="bPhone" data-i18n="f_phone">Phone Number</label>
+              <input type="tel" id="bPhone" class="form-control" required />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="bEmail" data-i18n="f_email">Email Address</label>
+              <input type="email" id="bEmail" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="bScope" data-i18n="f_scope">Primary Scope</label>
+              <select id="bScope" class="form-control">
+                <option value="Commercial Drywall">Commercial Drywall &amp; Level-5</option>
+                <option value="Metal Stud Framing">Metal Stud Framing</option>
+                <option value="Acoustical & Custom Ceilings">Acoustical &amp; Custom Ceilings</option>
+                <option value="Apartments / Multi-Family">Apartments &amp; Multi-Family</option>
+                <option value="Office Build-Out">Office Build-Out</option>
+                <option value="Warehouse / Large Commercial">Warehouse / Large Commercial</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bNotes" data-i18n="f_notes">Project Details, City &amp; Approximate Size</label>
+            <textarea id="bNotes" class="form-control"></textarea>
+          </div>
+
+          <button type="submit" id="btnBidSubmit" class="btn-primary" style="width:100%; padding:15px 18px;" data-i18n="f_submit">Send Bid / Estimate Request</button>
+          <div class="form-success" id="bidSuccessMsg" data-i18n="f_success">
+            Thank you! Your request has been received. Our estimating team will contact you shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <img src="images/logo_white.png" alt="Trademark Drywall LLC" style="height:42px; width:auto;" />
+          <div>
+            <div style="font-family:var(--font-display); font-size:20px; color:#fff; font-weight:700;">Trademark Drywall LLC</div>
+            <div style="font-size:12px; color:var(--copper-light);">trademarkdrywall.com | Romulus, MI</div>
+          </div>
+        </div>
+        <div style="display:flex; gap:24px; flex-wrap:wrap; font-size:13px;">
+          <a href="#capabilities" data-i18n="nav_cap">Capabilities</a>
+          <a href="#portfolio" data-i18n="nav_port">Real Projects</a>
+          <a href="#about" data-i18n="nav_about">About Us</a>
+          <a href="#contact" data-i18n="nav_contact">Request a Bid</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Trademark Drywall LLC. 11895 Wayne Rd., Suite 104, Romulus, MI 48174. All rights reserved.</span>
+        <span>Powered by <a href="https://itcyberwork.com" target="_blank" rel="noopener" style="color:var(--copper-light); font-weight:700;">IT Cyberwork</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="images/project_01_stairs_dome.jpg" alt="Project Detail" />
+      <div class="lightbox-caption" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <script>
+    let currentLang = 'en';
+    let currentTradeKey = 'drywall';
+
+    const TRADES = {
+      drywall: {
+        img: 'images_opt2/opt2_hero_commercial_drywall.jpg',
+        en: {
+          badge: 'Level-4 & Level-5 Smooth Finish',
+          title: 'Commercial Drywall & Level-5 Finish',
+          desc: 'High-production hanging, fire-rated shaft walls, moisture-resistant boards, and seamless Level-4 and Level-5 finishes engineered for critical architectural lighting.',
+          tags: ['Fire-Rated Assemblies', 'Level-5 Skim Coat', 'Soundproofing', 'Shaft Walls', 'Commercial Interiors']
+        },
+        es: {
+          badge: 'Acabado Liso Nivel 4 y Nivel 5',
+          title: 'Tablaroca Comercial y Acabado Nivel 5',
+          desc: 'Instalación de alto rendimiento, muros cortafuego, tablaroca resistente a humedad y acabados lisos Nivel 4 y Nivel 5 listos para iluminación arquitectónica.',
+          tags: ['Muros Cortafuego', 'Acabado Nivel 5', 'Aislamiento Acústico', 'Ductos', 'Interiores Comerciales']
+        },
+        fire: 100, speed: 100, finish: 100
+      },
+      framing: {
+        img: 'images/project_08_commercial_framing.jpg',
+        en: {
+          badge: 'Light & Heavy-Gauge Steel Studs',
+          title: 'Metal Stud Framing & Partitions',
+          desc: 'Laser-aligned interior partitions, soffits, curved bulkheads, and heavy-gauge commercial metal framing executed cleanly to architectural blueprints.',
+          tags: ['Steel Stud Partitions', 'Curved Bulkheads', 'Soffits & Coves', 'Fire Walls', 'Commercial Framing']
+        },
+        es: {
+          badge: 'Estructura Metálica Ligera y Pesada',
+          title: 'Estructura Metálica (Metal Stud Framing)',
+          desc: 'Muros divisorios alineados con láser, cajillos, arcos curvos y estructura metálica comercial de calibre pesado ejecutada al pie de los planos.',
+          tags: ['Muros Metálicos', 'Cajillos y Curvas', 'Divisiones', 'Muros Cortafuego', 'Obra Comercial']
+        },
+        fire: 100, speed: 100, finish: 100
+      },
+      ceilings: {
+        img: 'images_opt2/opt2_acoustical_ceiling.jpg',
+        en: {
+          badge: 'Acoustical Grids, Clouds & Domes',
+          title: 'Acoustical & Custom Architectural Ceilings',
+          desc: 'Precision suspended acoustical ceiling grids, sound-absorbing clouds, custom circular framing, and sculpted dome and tray ceilings for lobbies and executive suites.',
+          tags: ['Acoustical Grids', 'Circular Domes', 'Tray Ceilings', 'Acoustic Clouds', 'Executive Lobbies']
+        },
+        es: {
+          badge: 'Plafones Acústicos, Cúpulas y Cajillos',
+          title: 'Plafones Acústicos y Techos Arquitectónicos',
+          desc: 'Instalación precisa de plafón acústico modular, nubes acústicas, techos circulares y cúpulas arquitectónicas para recepciones, oficinas y residencias.',
+          tags: ['Plafón Modular', 'Cúpulas Circulares', 'Techos con Cajillo', 'Nubes Acústicas', 'Recepciones']
+        },
+        fire: 100, speed: 100, finish: 100
+      },
+      apartments: {
+        img: 'images/project_06_apartments_crane.jpg',
+        en: {
+          badge: 'Multi-Story Residential Production',
+          title: 'Apartments & Multi-Family Complexes',
+          desc: 'Dedicated multi-crew production for apartment buildings, mixed-use developments, and senior living facilities across Michigan and surrounding states.',
+          tags: ['Multi-Story Buildings', 'Corridor Fire Walls', 'Unit Turnovers', 'Sound Attenuation', 'On-Time Delivery']
+        },
+        es: {
+          badge: 'Producción Multi-Nivel Residencial',
+          title: 'Edificios de Departamentos y Multifamiliares',
+          desc: 'Cuadrillas especializadas de alto volumen para edificios de departamentos, complejos de uso mixto y desarrollos habitacionales en Michigan y estados vecinos.',
+          tags: ['Edificios Multi-Nivel', 'Muros Cortafuego', 'Unidades Completas', 'Aislamiento Acústico', 'Entrega Puntual']
+        },
+        fire: 100, speed: 100, finish: 100
+      },
+      offices: {
+        img: 'images/project_05_round_drop_ceiling.jpg',
+        en: {
+          badge: 'Tenant Improvements & Small Offices',
+          title: 'Office Build-Outs & Renovations',
+          desc: 'Clean, schedule-driven interior build-outs for corporate offices, medical clinics, conference suites, and retail spaces with minimal disruption.',
+          tags: ['Conference Rooms', 'Medical Suites', 'Retail Build-Outs', 'Glass-Ready Framing', 'Fast Turnaround']
+        },
+        es: {
+          badge: 'Adecuaciones y Oficinas Modernas',
+          title: 'Construcción y Remodelación de Oficinas',
+          desc: 'Adecuaciones interiores limpias y puntuales para oficinas corporativas, clínicas médicas, salas de juntas y locales comerciales.',
+          tags: ['Salas de Juntas', 'Clínicas Médicas', 'Locales Comerciales', 'Muros para Cristal', 'Entrega Rápida']
+        },
+        fire: 100, speed: 100, finish: 100
+      },
+      warehouses: {
+        img: 'images/project_07_multistory_complex.jpg',
+        en: {
+          badge: 'Industrial & High-Bay Execution',
+          title: 'Warehouses & Large-Scale Commercial',
+          desc: 'High-bay fire separation walls, warehouse office mezzanines, and industrial interior packages built safely with lift-certified commercial crews.',
+          tags: ['High-Bay Fire Walls', 'Warehouse Offices', 'Distribution Centers', 'Lift-Certified Crews', 'Midwest Coverage']
+        },
+        es: {
+          badge: 'Ejecución Industrial y Gran Escala',
+          title: 'Bodegas y Proyectos Comerciales Grandes',
+          desc: 'Muros divisorios cortafuego de gran altura, oficinas dentro de bodegas y paquetes industriales ejecutados con cuadrillas certificadas.',
+          tags: ['Muros de Gran Altura', 'Oficinas en Bodega', 'Centros Logísticos', 'Cuadrillas Certificadas', 'Cobertura Regional']
+        },
+        fire: 100, speed: 100, finish: 100
+      }
+    };
+
+    const PROJECTS = [
+      { img: 'images/project_01_stairs_dome.jpg', cat: 'ceilings', en: 'Curved Staircase & Ceiling Dome', es: 'Escalera Curva y Cúpula' },
+      { img: 'images/project_02_atrium_dome.jpg', cat: 'ceilings', en: 'Architectural Atrium Dome Finish', es: 'Cúpula Arquitectónica en Atrio' },
+      { img: 'images/project_03_tray_ceiling.jpg', cat: 'ceilings', en: 'Multi-Tier Tray Ceiling Craftsmanship', es: 'Techo con Cajillos Escalonados' },
+      { img: 'images/project_04_circular_ceiling_framing.jpg', cat: 'ceilings', en: 'Precision Circular Metal Ceiling Framing', es: 'Estructura Metálica Circular de Techo' },
+      { img: 'images/project_05_round_drop_ceiling.jpg', cat: 'ceilings', en: 'Custom Round Suspended Drop Ceiling', es: 'Plafón Suspendido Circular a Medida' },
+      { img: 'images/project_06_apartments_crane.jpg', cat: 'sites', en: 'Multi-Story Apartment Complex Build', es: 'Complejo de Departamentos Multi-Nivel' },
+      { img: 'images/project_07_multistory_complex.jpg', cat: 'sites', en: 'Large-Scale Commercial Complex', es: 'Complejo Comercial de Gran Escala' },
+      { img: 'images/project_08_commercial_framing.jpg', cat: 'framing', en: 'Commercial Metal Stud Framing Grid', es: 'Estructura Metálica Comercial' },
+      { img: 'images/project_09_site.jpg', cat: 'framing', en: 'Interior Steel Partition Framing', es: 'Muros Divisorios de Estructura Metálica' },
+      { img: 'images/project_10_site.jpg', cat: 'framing', en: 'Commercial Corridor Drywall Assembly', es: 'Instalación de Tablaroca en Pasillo' },
+      { img: 'images/project_11_site.jpg', cat: 'sites', en: 'High-Volume Interior Build-Out', es: 'Construcción Interior de Alto Volumen' },
+      { img: 'images/project_12_site.jpg', cat: 'framing', en: 'Precision Soffit & Bulkhead Framing', es: 'Cajillos y Estructura de Precisión' },
+      { img: 'images/project_13_site.jpg', cat: 'ceilings', en: 'Sculpted Ceiling Cove & Finish', es: 'Cajillo Perimetral y Acabado Liso' },
+      { img: 'images/project_14_site.jpg', cat: 'framing', en: 'Commercial Framing & Board Installation', es: 'Estructura y Colocación de Tablaroca' },
+      { img: 'images/project_15_site.jpg', cat: 'sites', en: 'Multi-Unit Interior Framing Stage', es: 'Etapa de Estructura Multi-Unidad' },
+      { img: 'images/project_16_site.jpg', cat: 'framing', en: 'Fire-Rated Wall Partition Assembly', es: 'Ensamble de Muro Cortafuego' },
+      { img: 'images/project_17_site.jpg', cat: 'sites', en: 'Active Commercial Jobsite Execution', es: 'Ejecución en Obra Comercial Activa' },
+      { img: 'images/project_18_site.jpg', cat: 'ceilings', en: 'Custom Architectural Ceiling Detail', es: 'Detalle de Techo Arquitectónico' },
+      { img: 'images/project_19_site.jpg', cat: 'framing', en: 'Steel Stud Framing & Mechanical Clearances', es: 'Estructura Metálica y Ductos' },
+      { img: 'images/project_20_site.jpg', cat: 'sites', en: 'Michigan Commercial Facility Project', es: 'Proyecto Comercial en Michigan' },
+      { img: 'images/project_21_site.jpg', cat: 'sites', en: 'Completed Interior Drywall Finish', es: 'Acabado Interior de Tablaroca Terminado' }
+    ];
+
+    const I18N = {
+      en: {
+        top_loc: '11895 Wayne Rd., Suite 104, Romulus, MI 48174',
+        top_est: 'Established 2002 | Michigan & Midwest Commercial Coverage',
+        nav_cap: 'Capabilities', nav_port: 'Real Projects', nav_about: 'About Us', nav_contact: 'Request a Bid', nav_cta: 'Request a Bid',
+        hero_eyebrow: 'Commercial & Architectural Drywall Contractors | Est. 2002',
+        hero_title: 'Precision Drywall, <span>Metal Framing</span> &amp; Acoustical Ceilings.',
+        hero_lead: 'Over 20 years of proven commercial and residential interior construction across Michigan and neighboring states. Built for offices, apartment buildings, warehouses, and custom architectural spaces.',
+        hero_cta_1: 'Request a Free Consultation & Bid',
+        hero_cta_2: 'View Our Projects',
+        hero_panel_sub: 'Based in Romulus, Michigan. Trusted by general contractors, commercial developers, and property owners for clean execution and on-schedule delivery.',
+        st_years: 'Years Experience', st_proj: 'Many Projects Built',
+        cap_kicker: 'Core Trades & Capabilities', cap_title: 'Every Space Counts — Engineered Inside Out',
+        cap_sub: 'Explore our six core commercial and architectural divisions. From heavy-gauge metal stud framing to Level-5 smooth drywall and sculpted custom ceilings.',
+        t_drywall: 'Commercial Drywall & Level-5', t_framing: 'Metal Stud Framing', t_ceilings: 'Acoustical & Custom Ceilings',
+        t_apartments: 'Apartments & Multi-Family', t_offices: 'Office Build-Outs', t_warehouses: 'Warehouses & Large Commercial',
+        sp_fire: 'Fire & Acoustic Code Precision', sp_speed: 'Crew Production & Schedule Reliability', sp_finish: 'Architectural Finish Precision', sp_apps: 'Typical Applications', trade_btn: 'Request a Bid for This Trade',
+        port_kicker: 'Verified Jobsite Portfolio', port_title: 'Real Completed & Active Projects',
+        port_sub: 'Tap any photograph to inspect our custom circular ceilings, commercial steel stud framing, atrium domes, and multi-story builds in full screen.',
+        pf_all: 'All Projects', pf_ceil: 'Custom Ceilings & Domes', pf_fram: 'Metal Framing & Commercial', pf_sites: 'Multi-Story & Jobsite Builds',
+        hq_kicker: 'About Trademark Drywall LLC', hq_title: 'Built in Romulus, MI. Expanding Across the Midwest.',
+        hq_desc: 'Established in 2002 (MMII), Trademark Drywall LLC has spent over 20 years delivering commercial offices, multi-story apartment complexes, warehouses, and custom architectural interiors across Michigan and neighboring states.',
+        pm_1_t: 'Building Planning', pm_1_d: 'Blueprint takeoffs, pre-construction coordination, and clear line-item proposals.',
+        pm_2_t: 'Renovating Spaces', pm_2_d: 'Fast tenant build-outs and interior remodeling with disciplined jobsite cleanliness.',
+        pm_3_t: 'Commercial & Real Estate', pm_3_d: 'Scalable crews for apartments, retail plazas, warehouses, and small offices.',
+        pm_4_t: 'Free Consultation', pm_4_d: 'Honest budget quotations and fast, reliable scheduling from start to sign-off.',
+        c_kicker: 'Get In Touch', c_title: 'Let\'s Discuss Your Drywall & Framing Project',
+        c_sub: 'Free consultation, accurate budget quotations, and dependable commercial or residential crews across Michigan.',
+        c_phone_lbl: 'Direct Phone', c_email_lbl: 'Official Email', c_addr_lbl: 'Headquarters',
+        c_call_now: 'Call Now: (313) 520-3935', c_wa_now: 'Message on WhatsApp',
+        f_title: 'Request a Bid or Free Consultation', f_sub: 'Share your project location, scope, and timeline. Our Romulus team responds promptly.',
+        f_name: 'Full Name / Company', f_phone: 'Phone Number', f_email: 'Email Address', f_scope: 'Primary Scope',
+        f_notes: 'Project Details, City & Approximate Size', f_submit: 'Send Bid / Estimate Request',
+        f_success: 'Thank you! Your request has been received. Our estimating team will contact you shortly.'
+      },
+      es: {
+        top_loc: '11895 Wayne Rd., Suite 104, Romulus, MI 48174',
+        top_est: 'Establecidos en 2002 | Cobertura Comercial en Michigan y Estados Vecinos',
+        nav_cap: 'Especialidades', nav_port: 'Obras Reales', nav_about: 'Nosotros', nav_contact: 'Cotización', nav_cta: 'Cotización',
+        hero_eyebrow: 'Contratistas de Tablaroca Comercial y Arquitectónica | Est. 2002',
+        hero_title: 'Tablaroca de Precisión, <span>Estructura Metálica</span> y Plafones Acústicos.',
+        hero_lead: 'Más de 20 años de experiencia comprobada en construcción interior comercial y residencial en Michigan y estados cercanos. Especialistas en oficinas, departamentos, bodegas y techos arquitectónicos.',
+        hero_cta_1: 'Solicitar Consulta y Cotización Gratis',
+        hero_cta_2: 'Ver Nuestros Proyectos',
+        hero_panel_sub: 'Con sede en Romulus, Michigan. Contratistas generales, desarrolladores y dueños confían en nuestra limpieza y cumplimiento en tiempo.',
+        st_years: 'Años de Experiencia', st_proj: 'Muchos Proyectos Construidos',
+        cap_kicker: 'Divisiones y Especialidades', cap_title: 'Cada Espacio Cuenta — Ingeniería Interior Completa',
+        cap_sub: 'Explora nuestras seis especialidades comerciales y arquitectónicas: desde estructura metálica pesada hasta acabados lisos Nivel 5 y cúpulas a medida.',
+        t_drywall: 'Tablaroca Comercial Nivel 5', t_framing: 'Estructura Metálica', t_ceilings: 'Plafones y Techos a Medida',
+        t_apartments: 'Departamentos y Multi-Nivel', t_offices: 'Construcción de Oficinas', t_warehouses: 'Bodegas y Obra Grande',
+        sp_fire: 'Cumplimiento Cortafuego y Acústico', sp_speed: 'Velocidad de Cuadrilla y Puntualidad', sp_finish: 'Precisión de Acabado Arquitectónico', sp_apps: 'Aplicaciones Típicas', trade_btn: 'Solicitar Cotización de Este Servicio',
+        port_kicker: 'Portafolio Real de Obras', port_title: 'Proyectos Reales Ejecutados',
+        port_sub: 'Toca cualquier fotografía para ver en pantalla completa nuestras cúpulas, estructura metálica comercial, plafones circulares y edificios.',
+        pf_all: 'Todos los Proyectos', pf_ceil: 'Techos y Cúpulas', pf_fram: 'Estructura Metálica y Comercial', pf_sites: 'Edificios y Obras',
+        hq_kicker: 'Sobre Trademark Drywall LLC', hq_title: 'Con Base en Romulus, MI. Creciendo en el Medio Oeste.',
+        hq_desc: 'Establecidos en 2002 (MMII), en Trademark Drywall LLC llevamos más de 20 años construyendo oficinas, complejos de departamentos, bodegas e interiores arquitectónicos en Michigan y estados vecinos.',
+        pm_1_t: 'Planeación de Obra', pm_1_d: 'Cuantificación de planos, coordinación previa y propuestas claras.',
+        pm_2_t: 'Renovación de Espacios', pm_2_d: 'Adecuaciones rápidas y remodelaciones con disciplina y limpieza total.',
+        pm_3_t: 'Comercial e Inmobiliario', pm_3_d: 'Cuadrillas escalables para departamentos, plazas, bodegas y oficinas.',
+        pm_4_t: 'Consulta Gratuita', pm_4_d: 'Cotizaciones honestas y programación confiable de principio a fin.',
+        c_kicker: 'Contáctanos', c_title: 'Hablemos de tu Proyecto de Tablaroca y Estructura',
+        c_sub: 'Consulta gratuita, cotizaciones precisas y cuadrillas confiables en todo Michigan.',
+        c_phone_lbl: 'Teléfono Directo', c_email_lbl: 'Correo Oficial', c_addr_lbl: 'Oficina Central',
+        c_call_now: 'Llamar Ahora: (313) 520-3935', c_wa_now: 'Contáctanos por WhatsApp',
+        f_title: 'Solicitar Cotización o Consulta Gratis', f_sub: 'Compártenos la ciudad, alcance y fechas de tu obra. Respondemos rápido desde Romulus.',
+        f_name: 'Nombre Completo / Empresa', f_phone: 'Teléfono', f_email: 'Correo Electrónico', f_scope: 'Servicio Principal',
+        f_notes: 'Detalles de Obra, Ciudad y Tamaño Aproximado', f_submit: 'Enviar Solicitud de Cotización',
+        f_success: '¡Gracias! Hemos recibido tu solicitud. Nuestro equipo de presupuestos se comunicará contigo pronto.'
+      }
+    };
+
+    let activeFilter = 'all';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('btnLangEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnLangEs').classList.toggle('active', lang === 'es');
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const k = el.getAttribute('data-i18n-html');
+        if (dict[k]) el.innerHTML = dict[k];
+      });
+      renderTrade(currentTradeKey);
+      renderPortfolio(activeFilter);
+    }
+
+    function selectTrade(key) {
+      currentTradeKey = key;
+      document.querySelectorAll('.trade-tab').forEach(b => b.classList.toggle('active', b.getAttribute('data-trade') === key));
+      renderTrade(key);
+    }
+
+    function renderTrade(key) {
+      const t = TRADES[key] || TRADES.drywall;
+      const c = t[currentLang];
+      document.getElementById('tradeImg').src = t.img;
+      document.getElementById('tradeBadge').textContent = c.badge;
+      document.getElementById('tradeTitle').textContent = c.title;
+      document.getElementById('tradeDesc').textContent = c.desc;
+      document.getElementById('valFire').textContent = t.fire + '%';
+      document.getElementById('barFire').style.width = t.fire + '%';
+      document.getElementById('valSpeed').textContent = t.speed + '%';
+      document.getElementById('barSpeed').style.width = t.speed + '%';
+      document.getElementById('valFinish').textContent = t.finish + '%';
+      document.getElementById('barFinish').style.width = t.finish + '%';
+      const wrap = document.getElementById('tradeTags');
+      wrap.innerHTML = '';
+      c.tags.forEach(tag => {
+        const s = document.createElement('span');
+        s.className = 'ideal-tag';
+        s.textContent = tag;
+        wrap.appendChild(s);
+      });
+    }
+
+    function jumpToBid() {
+      const map = {
+        drywall: 'Commercial Drywall',
+        framing: 'Metal Stud Framing',
+        ceilings: 'Acoustical & Custom Ceilings',
+        apartments: 'Apartments / Multi-Family',
+        offices: 'Office Build-Out',
+        warehouses: 'Warehouse / Large Commercial'
+      };
+      const sel = document.getElementById('bScope');
+      if (sel && map[currentTradeKey]) sel.value = map[currentTradeKey];
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      const nm = document.getElementById('bName');
+      if (nm) nm.focus();
+    }
+
+    function filterPortfolio(cat, btn) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderPortfolio(cat);
+    }
+
+    function renderPortfolio(cat) {
+      const grid = document.getElementById('portfolioGrid');
+      grid.innerHTML = '';
+      const catNames = {
+        ceilings: currentLang === 'es' ? 'Techos y Cúpulas' : 'Custom Ceilings',
+        framing: currentLang === 'es' ? 'Estructura Metálica' : 'Metal Framing',
+        sites: currentLang === 'es' ? 'Obra Comercial' : 'Commercial Build'
+      };
+      PROJECTS.filter(p => cat === 'all' || p.cat === cat).forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'proj-card';
+        card.onclick = () => openLightbox(p.img, p[currentLang]);
+        card.innerHTML = `
+          <img src="${p.img}" alt="${p[currentLang]}" loading="lazy" />
+          <div class="proj-caption">
+            <span class="proj-cat">${catNames[p.cat]}</span>
+            <div class="proj-title">${p[currentLang]}</div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCap').textContent = caption;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox(e) {
+      if (!e || e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    }
+
+    async function handleBidSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('btnBidSubmit');
+      const box = document.getElementById('bidSuccessMsg');
+      const orig = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = currentLang === 'es' ? 'Enviando...' : 'Sending...';
+
+      const payload = {
+        name: document.getElementById('bName').value.trim(),
+        phone: document.getElementById('bPhone').value.trim(),
+        email: document.getElementById('bEmail').value.trim(),
+        scope: document.getElementById('bScope').value,
+        details: document.getElementById('bNotes').value.trim(),
+        _subject: 'New Bid / Estimate Request - Trademark Drywall LLC',
+        _template: 'table'
+      };
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/info@trademarkdrywall.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('fallback');
+        box.style.display = 'block';
+        document.getElementById('bidForm').reset();
+      } catch (err) {
+        const subj = encodeURIComponent('Bid Request - ' + payload.scope + ' (' + payload.name + ')');
+        const body = encodeURIComponent('Name: ' + payload.name + '\nPhone: ' + payload.phone + '\nEmail: ' + payload.email + '\nScope: ' + payload.scope + '\n\nDetails:\n' + payload.details);
+        box.style.display = 'block';
+        window.location.href = 'mailto:info@trademarkdrywall.com?subject=' + subj + '&body=' + body;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = orig;
+      }
+    }
+
+    renderTrade('drywall');
+    renderPortfolio('all');
+  </script>
+</body>
+</html>
