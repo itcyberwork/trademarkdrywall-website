@@ -11,6 +11,9 @@
   <meta name="theme-color" content="#0E141B" />
   <meta name="geo.region" content="US" />
   <link rel="canonical" href="https://www.trademarkdrywall.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.trademarkdrywall.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.trademarkdrywall.com/" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -28,35 +31,80 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "GeneralContractor",
-    "name": "Trademark Drywall LLC",
-    "foundingDate": "2002",
-    "url": "https://www.trademarkdrywall.com/",
-    "logo": "https://www.trademarkdrywall.com/images/logo_dark.png",
-    "image": "https://www.trademarkdrywall.com/images_opt2/opt2_hero_commercial_drywall.jpg",
-    "telephone": "+1-313-520-3935",
-    "email": "info@trademarkdrywall.com",
-    "description": "Premier commercial and architectural drywall, Level-5 finishing, metal stud framing, acoustical ceilings, multi-story apartment complexes, corporate office build-outs, and large warehouse interiors headquartered in Michigan and serving commercial developers nationwide across the United States.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "11895 Wayne Rd., Suite 104",
-      "addressLocality": "Romulus",
-      "addressRegion": "MI",
-      "postalCode": "48174",
-      "addressCountry": "US"
-    },
-    "areaServed": [
-      { "@type": "Country", "name": "United States" },
-      { "@type": "State", "name": "Michigan" }
-    ],
-    "priceRange": "$$",
-    "serviceType": [
-      "Commercial Drywall and Level-5 Finish",
-      "Metal Stud Framing",
-      "Acoustical and Custom Architectural Ceilings",
-      "Apartments and Multi-Family Interior Construction",
-      "Office Build-Outs and Renovations",
-      "Warehouses and Large-Scale Commercial"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.trademarkdrywall.com/#website",
+        "url": "https://www.trademarkdrywall.com/",
+        "name": "Trademark Drywall LLC",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "GeneralContractor",
+        "@id": "https://www.trademarkdrywall.com/#business",
+        "name": "Trademark Drywall LLC",
+        "foundingDate": "2002",
+        "url": "https://www.trademarkdrywall.com/",
+        "logo": "https://www.trademarkdrywall.com/images/logo_dark.png",
+        "image": "https://www.trademarkdrywall.com/images_opt2/opt2_hero_commercial_drywall.jpg",
+        "telephone": "+1-313-520-3935",
+        "email": "info@trademarkdrywall.com",
+        "description": "Premier commercial and architectural drywall, Level-5 finishing, metal stud framing, acoustical ceilings, multi-story apartment complexes, corporate office build-outs, and large warehouse interiors headquartered in Michigan and serving commercial developers nationwide across the United States.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "11895 Wayne Rd., Suite 104",
+          "addressLocality": "Romulus",
+          "addressRegion": "MI",
+          "postalCode": "48174",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          { "@type": "Country", "name": "United States" },
+          { "@type": "State", "name": "Michigan" }
+        ],
+        "priceRange": "$$",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Commercial Drywall, Metal Framing, and Ceiling Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Drywall and Level-5 Finish" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Metal Stud Framing and Steel Partitions" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Acoustical and Custom Architectural Ceilings" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apartments and Multi-Family Interior Construction" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Office Build-Outs and Commercial Renovations" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Warehouses and Large-Scale Industrial Interiors" } }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Trademark Drywall LLC handle large commercial drywall and metal framing projects nationwide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Established in 2002 and headquartered in Romulus, Michigan, Trademark Drywall LLC provides scalable commercial crews for offices, multi-story apartments, warehouses, and custom architectural interiors across Michigan and nationwide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What ceiling and drywall finishes does Trademark Drywall LLC specialize in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trademark Drywall LLC executes fire-rated shaft walls, Level-4 and Level-5 smooth drywall finishes, heavy-gauge steel stud framing, suspended acoustical ceilings, and custom curved domes and tray ceilings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can general contractors and developers request a commercial bid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Call (313) 520-3935, email info@trademarkdrywall.com, message on WhatsApp, or submit project details directly through the bid request form at www.trademarkdrywall.com."
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
